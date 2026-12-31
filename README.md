@@ -1,2 +1,2 @@
-# Money-tracker-
-A simple app to track expenses 
+# Moneytracker
+A simple money tracker pro app with html
